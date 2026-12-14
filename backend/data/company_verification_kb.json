@@ -1,0 +1,231 @@
+{
+  "source_name": "KavachNet Verified Registry KB",
+  "source_updated_at": "2026-12-13",
+  "companies": [
+    {
+      "name": "Amazon",
+      "aliases": ["amazon", "aws", "amazon india", "amazon web services", "amazon wow"],
+      "official_domains": ["amazon.jobs", "amazon.com", "amazon.in", "aws.amazon.com"],
+      "official_channel_note": "Official Amazon and AWS roles are posted on amazon.jobs and use @amazon.com / @amazon.in recruiter emails — never paid Google Forms, Telegram groups, or personal UPI links.",
+      "check_steps": [
+        "Search the exact Job ID or role title directly on https://www.amazon.jobs.",
+        "Verify any email contact ends strictly with @amazon.com or @amazon.in.",
+        "Never pay any registration, training, or onboarding fee for an Amazon role."
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "aliases": ["microsoft", "msft", "microsoft india", "microsoft student club", "mlsa"],
+      "official_domains": ["careers.microsoft.com", "microsoft.com", "teams.microsoft.com", "mvp.microsoft.com", "studentambassadors.microsoft.com"],
+      "official_channel_note": "Official Microsoft hiring uses careers.microsoft.com and Microsoft Student Ambassador programs never charge fees or force WhatsApp friend-referral quotas.",
+      "check_steps": [
+        "Confirm openings on https://careers.microsoft.com or official university placement notices.",
+        "Ignore unofficial 'Microsoft Student Club' calls or posts asking to add 5-6 friends on WhatsApp or pay workshop/internship fees."
+      ]
+    },
+    {
+      "name": "Google",
+      "aliases": ["google", "google india", "google developer", "gdsc", "gdg"],
+      "official_domains": ["careers.google.com", "google.com", "buildyourfuture.withgoogle.com", "developers.google.com", "gdg.community.dev"],
+      "official_channel_note": "Official Google hiring runs through careers.google.com and Build Your Future portals with zero registration or certificate fees.",
+      "check_steps": [
+        "Check https://careers.google.com or your verified college placement portal for genuine internship listings.",
+        "Be wary of LinkedIn/WhatsApp posts using shortened links or external payment portals claiming Google backing."
+      ]
+    },
+    {
+      "name": "ServiceNow",
+      "aliases": ["servicenow", "service now"],
+      "official_domains": ["careers.servicenow.com", "servicenow.com"],
+      "official_channel_note": "ServiceNow official recruiting occurs via careers.servicenow.com and Workday portals on servicenow.com without candidate fees.",
+      "check_steps": [
+        "Verify the job requisition ID directly on https://careers.servicenow.com.",
+        "Do not submit sensitive Aadhaar/PAN or pay fees through unverified Google Forms or Telegram bots."
+      ]
+    },
+    {
+      "name": "Walmart",
+      "aliases": ["walmart", "walmart global tech", "walmart labs"],
+      "official_domains": ["careers.walmart.com", "walmart.com", "tech.walmart.com"],
+      "official_channel_note": "Walmart Global Tech hiring is hosted on careers.walmart.com (and verified university platforms) with zero upfront charges.",
+      "check_steps": [
+        "Cross-check the job posting on https://careers.walmart.com.",
+        "Confirm recruiter outreach comes from an @walmart.com address."
+      ]
+    },
+    {
+      "name": "IBM",
+      "aliases": ["ibm", "ibm india", "ibm skillsbuild"],
+      "official_domains": ["ibm.com", "careers.ibm.com", "skillsbuild.org"],
+      "official_channel_note": "Official IBM jobs and SkillsBuild programs use ibm.com and skillsbuild.org — never paid WhatsApp certificate funnels.",
+      "check_steps": [
+        "Verify the role directly on https://www.ibm.com/careers.",
+        "Decline any third-party poster asking for Rs 200-999 for an 'IBM internship certificate'."
+      ]
+    },
+    {
+      "name": "Zscaler",
+      "aliases": ["zscaler"],
+      "official_domains": ["zscaler.com", "careers.zscaler.com"],
+      "official_channel_note": "Official Zscaler engineering and internship roles are published on zscaler.com/careers without registration deposits.",
+      "check_steps": [
+        "Verify the requisition directly on https://www.zscaler.com/careers.",
+        "Reject any offer claiming instant selection without technical interviews."
+      ]
+    },
+    {
+      "name": "TCS",
+      "aliases": ["tcs", "tata consultancy"],
+      "official_domains": ["tcs.com", "nextstep.tcs.com"],
+      "official_channel_note": "TCS campus and off-campus drives run exclusively through nextstep.tcs.com and verified college placement cells.",
+      "check_steps": [
+        "Log into https://nextstep.tcs.com directly rather than clicking third-party referral links.",
+        "TCS never charges candidates for interviews, laptops, or onboarding."
+      ]
+    },
+    {
+      "name": "Infosys",
+      "aliases": ["infosys", "infytq"],
+      "official_domains": ["infosys.com", "infytq.infosys.com"],
+      "official_channel_note": "Infosys official hiring uses infosys.com/careers and verified campus placement notices without upfront payment.",
+      "check_steps": [
+        "Check https://www.infosys.com/careers directly to verify the role.",
+        "Never pay processing or kit charges to individual UPI IDs."
+      ]
+    },
+    {
+      "name": "SBI",
+      "aliases": ["sbi", "state bank of india", "yono"],
+      "official_domains": ["onlinesbi.com", "onlinesbi.sbi", "sbi.co.in", "bank.sbi"],
+      "official_channel_note": "State Bank of India uses sbi.co.in and onlinesbi.sbi — never .xyz/.top links or WhatsApp KYC/QR requests.",
+      "check_steps": [
+        "Check alerts only inside the official YONO app or https://sbi.co.in.",
+        "Never scan a QR code or enter your UPI PIN for KYC updates or refunds."
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "name": "IIT Bombay",
+      "aliases": ["iit bombay", "iitb", "indian institute of technology bombay"],
+      "official_domains": ["iitb.ac.in"],
+      "official_channel_note": "Official IIT Bombay academic, placement, examination, and event portals use *.iitb.ac.in.",
+      "check_steps": [
+        "Verify notice or registration link directly on https://www.iitb.ac.in.",
+        "Confirm student events or hackathons listed on third-party platforms via an official iitb.ac.in announcement."
+      ]
+    },
+    {
+      "name": "IIT Madras",
+      "aliases": ["iit madras", "iitm", "indian institute of technology madras"],
+      "official_domains": ["iitm.ac.in"],
+      "official_channel_note": "Official IIT Madras programs, BS Degree, and campus portals use *.iitm.ac.in.",
+      "check_steps": [
+        "Confirm details directly on https://www.iitm.ac.in or https://study.iitm.ac.in.",
+        "Never pay examination or registration fees to personal UPI IDs."
+      ]
+    },
+    {
+      "name": "IIT Delhi",
+      "aliases": ["iit delhi", "iitd", "indian institute of technology delhi"],
+      "official_domains": ["iitd.ac.in"],
+      "official_channel_note": "Official IIT Delhi portals and notices are hosted under *.iitd.ac.in.",
+      "check_steps": [
+        "Verify circulars and recruitment notices on https://home.iitd.ac.in."
+      ]
+    },
+    {
+      "name": "NIT Warangal",
+      "aliases": ["nit warangal", "nitw", "national institute of technology warangal"],
+      "official_domains": ["nitw.ac.in"],
+      "official_channel_note": "Official NIT Warangal academic, exam, and placement notices are published on *.nitw.ac.in.",
+      "check_steps": [
+        "Cross-check examination, fee, and placement circulars directly on https://www.nitw.ac.in."
+      ]
+    },
+    {
+      "name": "JNTU Hyderabad",
+      "aliases": ["jntuh", "jntu hyderabad", "jawaharlal nehru technological university hyderabad"],
+      "official_domains": ["jntuh.ac.in"],
+      "official_channel_note": "Official JNTUH examination results, hall tickets, and circulars use *.jntuh.ac.in.",
+      "check_steps": [
+        "Check exam notifications directly on https://jntuh.ac.in before scanning external fee QRs."
+      ]
+    },
+    {
+      "name": "Osmania University",
+      "aliases": ["osmania university", "osmania"],
+      "official_domains": ["osmania.ac.in"],
+      "official_channel_note": "Official Osmania University admissions and exam updates are hosted on *.osmania.ac.in.",
+      "check_steps": [
+        "Verify exam and scholarship links on https://www.osmania.ac.in."
+      ]
+    },
+    {
+      "name": "NPTEL / SWAYAM",
+      "aliases": ["nptel", "swayam"],
+      "official_domains": ["nptel.ac.in", "swayam.gov.in", "onlinecourses.nptel.ac.in"],
+      "official_channel_note": "Official NPTEL/SWAYAM course and exam registrations run through nptel.ac.in and swayam.gov.in.",
+      "check_steps": [
+        "Verify exam fee payments exclusively inside swayam.gov.in or nptel.ac.in."
+      ]
+    },
+    {
+      "name": "AICTE / NTA / UGC",
+      "aliases": ["aicte", "ugc", "national testing agency", "nta"],
+      "official_domains": ["aicte-india.org", "ugc.gov.in", "nta.ac.in"],
+      "official_channel_note": "Official AICTE, UGC, and NTA exam/scholarship portals use aicte-india.org, ugc.gov.in, and nta.ac.in.",
+      "check_steps": [
+        "Verify scholarship and national exam links directly on *.gov.in or nta.ac.in."
+      ]
+    },
+    {
+      "name": "KL University",
+      "aliases": ["kl university", "klef", "koneru lakshmaiah"],
+      "official_domains": ["kluniversity.in"],
+      "official_channel_note": "Official KL University student, exam, and placement portals use *.kluniversity.in.",
+      "check_steps": [
+        "Confirm circulars directly via https://www.kluniversity.in."
+      ]
+    }
+  ],
+  "trusted_third_party_platforms": [
+    "unstop.com",
+    "devfolio.co",
+    "eventbrite.com",
+    "lu.ma",
+    "meetup.com",
+    "konfhub.com",
+    "townscript.com",
+    "forms.gle",
+    "docs.google.com",
+    "allevents.in"
+  ],
+  "linkedin_scam_patterns": [
+    {
+      "id": "google_forms_big_tech_lure",
+      "title": "Google Form Funnel for Big-Tech Role",
+      "note": "Big-tech companies use official applicant tracking portals (e.g. amazon.jobs, careers.microsoft.com), not public Google Forms (forms.gle / docs.google.com/forms) in viral posts."
+    },
+    {
+      "id": "shortened_redirect_link",
+      "title": "Shortened / Obfuscated Redirect URL",
+      "note": "Shortened URLs (bit.ly, tinyurl.com, cutt.ly, etc.) hide the real landing domain and are frequently used in phishing or paid-course funnel posts."
+    },
+    {
+      "id": "whatsapp_telegram_funnel",
+      "title": "WhatsApp / Telegram Group Funnel",
+      "note": "Legitimate recruiters do not require joining WhatsApp/Telegram groups, commenting 'Interested', or inviting friends to unlock job/internship links."
+    },
+    {
+      "id": "upfront_fee_or_training_deposit",
+      "title": "Upfront Fee / Training / Certificate Deposit",
+      "note": "Genuine employers and official tech programs never charge registration, certificate, training, or refundable laptop deposits for hiring."
+    },
+    {
+      "id": "brand_domain_qr_mismatch",
+      "title": "Brand vs. Link / QR Domain Mismatch",
+      "note": "The visual post claims a well-known brand while the embedded link or QR code resolves to an unrelated third-party domain or personal UPI handle."
+    }
+  ]
+}

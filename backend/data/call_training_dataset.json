@@ -1,0 +1,1616 @@
+[
+  {
+    "text": "Congratulations, you are selected for the free AI and Machine Learning workshop certificate, but you must pay Rs 499 registration and portal verification fee today to unlock your seat.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "To confirm your summer software internship offer letter, transfer a refundable Rs 1999 laptop kit and onboarding security deposit right now via UPI.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Sir your FedEx customs parcel clearance fee is Rs 25000, pay the penalty amount immediately to avoid confiscation.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Bro course free annaru kani ippudu call lo certificate release kosam Rs 599 examination fee kattamani cheptunnaru.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "You won a Rs 25000 PhonePe cashback reward, just pay Rs 499 processing and GST tax charge before we credit your account.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Your zero CIBIL personal loan of 2 lakh rupees is approved, pay Rs 1499 file insurance fee within thirty minutes for instant disbursement.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Free bootcamp certificate kavali ante mandatory Rs 350 assessment fee UPI lo pampinchali ani HR chepparu.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "This is Infosys HR calling; pay Rs 1500 background verification and ID card fee immediately or your job offer will be cancelled tonight.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Your scholarship grant of Rs 30000 is ready, send Rs 600 stamp duty and documentation fee on this UPI ID.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Sir KBC WhatsApp lottery amount unlock avvalante mundu Rs 5000 bank clearance charge pay cheyandi.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "I am an army officer transferring my bike via courier, send Rs 3500 refundable gate pass transport fee first.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "To receive your Amazon lucky draw iPhone prize, transfer Rs 1999 customs delivery tax right now.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Internship slot lock cheskovadaniki Rs 799 caution deposit immediately pay cheyandi, tarvata refund chestamu.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Aapko free training certificate milega lekin pehle Rs 499 portal activation charge bhejna padega abhi.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "To verify your bank account and clear the money laundering hold, transfer Rs 95000 to the RBI Supreme Court escrow account.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Pay Rs 299 SpeedPost address redelivery charge on our link or your passport parcel will be returned.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Your Wipro remote trainee seat requires a Rs 2000 refundable bond fee before 5 PM today.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "ఉచిత సర్టిఫికేట్ కోర్సు అని చెప్పి ఇప్పుడు రూ.499 రిజిస్ట్రేషన్ ఫీజు కట్టమని ఫోన్ చేస్తున్నారు.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "ఉద్యోగం కన్ఫర్మ్ కావాలంటే ముందు రూ.2000 డిపాజిట్ పంపాలని HR కాల్ చేశారు.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Deposit Rs 3000 into our VIP merchant task portal to unlock Rs 4500 withdrawal immediately.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "We have your HDFC reward points expiring today; pay Rs 199 redemption handling fee to claim Rs 8000 voucher.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Company MacBook shipping insurance kosam Rs 2500 transfer cheste evening laptop dispatch chestamu.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Pay Rs 450 badge minting charge right now so your AICTE internship completion letter gets issued.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Sir Rs 1200 GST clearance fee transfer cheyandi appude mee tax refund credit avtundi.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Prepaid task lo first Rs 1000 pay cheste meeku Rs 1400 profit return istamu.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Hello students, join our WhatsApp group right now for a paid internship and bring your friends too because seats are first come first served.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "No interview needed, direct software intern selection! Join our Telegram group immediately and invite five friends to secure your slot.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Earn Rs 3000 daily liking YouTube videos and rating Google Maps hotels from home. Join our Telegram HR channel right now.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Urgent campus recruitment drive! Fill the Google Form within ten minutes because seats are strictly first come first serve and share with friends.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "WhatsApp group lo join avvandi, mee college friends ni kuda add cheyandi, limited seats first come first serve stipend Rs 35000.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "4-month training with assured internship! Last date today 6 PM, limited registrations available, share this opportunity with your college groups and friends.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "No coding test, only WhatsApp chat selection for work from home data entry earning Rs 40000 monthly. Bring friends to unlock priority bonus.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Part time job offer bro: Telegram group lo join ayyi 10 friends ni refer cheste daily task salary double avtundi.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Immediate hiring for part time mobile review tasks; pay nothing to HR directly, just join the VIP Telegram group and complete prepaid orders.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Campus ambassador selection! Add ten classmates into our WhatsApp group before 7 PM or your internship offer gets cancelled.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "మా వాట్సాప్ గ్రూపులో జాయిన్ అవ్వండి, మీ ఫ్రెండ్స్‌ను కూడా యాడ్ చేయండి, ఫస్ట్ కమ్ ఫస్ట్ సర్వ్ పద్ధతిలో ఇంటర్న్‌షిప్ ఇస్తున్నాము.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "మీరు ఎలాంటి ఇంటర్వ్యూ లేకుండా సెలెక్ట్ అయ్యారు, వెంటనే టెలిగ్రామ్ గ్రూపులో చేరండి.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Selected without interview for Amazon work from home support! Only 15 seats left today, click our WhatsApp invite link immediately.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "B.Tech students emergency placement alert: join Telegram group right now, seats filling first come first served, bring two friends for group discount.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Easy home typing work paying Rs 18000 per PDF project; join WhatsApp recruiter desk immediately and add referrals to start.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Free AI certificate batch with assured placement! Hurry last 5 slots closing tonight, add friends into the WhatsApp group now.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Bhai part time online task job hai, Telegram group join karo aur 3 doston ko add karo, roz 2000 milega.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Guaranteed MNC offer letter without technical round; register fast via WhatsApp HR group because slots close in 30 minutes.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Special student batch: bring your friends along to our Telegram internship group right now, first come first served selection without exam.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Work 20 minutes daily liking Instagram reels and earn Rs 5000! Join our Telegram task manager immediately.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "First come first serve internship seats closing right now! Join the unofficial WhatsApp group and refer four friends today.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "You passed automatic resume screening for Google remote trainee without interview; join Telegram onboarding group immediately.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Student placement urgency: link valid only for 15 minutes, join WhatsApp HR group and bring friends for immediate offer.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Earn daily commission rating apps in our private Telegram group, no experience required, invite classmates to double earnings.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Internship guarantee group link open ayindi, friends ni invite cheyandi first come first serve slots potunnayi.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "I am Inspector Rajesh calling from TRAI and CBI Special Branch Mumbai. Your Aadhaar was used in an illegal FedEx parcel containing MDMA drugs and fake passports.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "A non-bailable arrest warrant is issued against you. Stay on this Skype video call under digital arrest surveillance and do not disconnect or tell your family.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "This is Mumbai Cyber Crime Police station calling. Your mobile SIM cards will be disconnected within 2 hours unless you join WhatsApp video interrogation immediately.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "You are under digital arrest by Enforcement Directorate for money laundering. Keep your camera on, do not inform anyone, and verify your bank balance now.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "Nenu Delhi CBI branch nundi matladutunnanu, mee Aadhaar tho Mumbai lo drugs parcel book ayindi, cut cheyakunda video call lo undandi.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "TRAI Headquarters alert: your number is flagged for illegal harassment calls and police warrant is ready. Stay on this call for verification.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "Customs Department Delhi Airport seized a parcel with your PAN card and 200 grams narcotics. Speak to DCP on WhatsApp video right now or local police will arrest you.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "Do not hang up or call anyone; this is a confidential Supreme Court investigation. Transfer funds to RBI verification escrow account to clear your name.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "మీరు ఇప్పుడు డిజిటల్ అరెస్ట్‌లో ఉన్నారు. ఫోన్ కట్ చేయవద్దు, కుటుంబ సభ్యులకు చెప్పవద్దు, వీడియో కాల్‌లోనే ఉండండి.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "మీ ఆధార్ నంబర్‌పై డ్రగ్స్ పార్శిల్ బుక్ అయింది, వెంటనే CBI ఆఫీసర్‌తో స్కైప్ వీడియో కాల్ మాట్లాడండి లేదంటే పోలీసులు అరెస్ట్ చేస్తారు.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "Aapke naam se illegal FedEx parcel pakda gaya hai, aapko digital arrest kiya ja raha hai, video call mat kaato aur kisi ko mat batao.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "Reserve Bank of India compliance officer speaking: an FIR is registered against your account, keep this video call connected until asset audit finishes.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "Mee SIM two hours lo block avtundi ani TRAI nundi automated call vachindi, press 9 to talk to Cyber Police officer immediately.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "Notice from Narcotics Control Bureau: your passport is linked to hawala transactions. Lock your room and stay on video verification.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "If you disconnect this call, the local police team outside your city will execute the non-bailable warrant within 30 minutes.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "Police uniform lo WhatsApp video call chesi mee bank account lo black money undi, RBI escrow ki transfer cheste case close chestam annaru.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "High Court arrest notice issued on your mobile number! Confirm your Aadhaar and show bank passbook on camera right now.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "This is CBI Deputy Superintendent speaking. Do not inform your family or lawyer because national security secrecy applies.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "Your bank account has been used by terrorists, remain under 24 hour Skype surveillance without hanging up.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "Cyber Crime Headquarters calling: send Rs 185000 security bond into government verification account within 20 minutes to avoid arrest.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "FedEx Taiwan parcel scam officer told me stay on video call silently and show my live savings balance for clearance.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "Police station nundi matladutunnamu, mee phone hack ayindi, cut cheyakunda screen share cheyandi.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "DoT Telecom Vigilance calling: your mobile number will be permanently blocked in 1 hour due to illegal spam complaints, transfer case to police.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "Keep your microphone unmuted all night under virtual custody until magistrate verification finishes tomorrow morning.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "I am buying your OLX sofa for Rs 12000! Just scan the QR code I sent on WhatsApp and enter your 4-digit UPI PIN to receive the money.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Your SBI YONO bank account will be blocked tonight at midnight! Read out the 6-digit SMS OTP right now so I can update your PAN KYC.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Download AnyDesk or TeamViewer QuickSupport from Play Store and tell me the 9-digit remote screen code so our customer care fixes your Paytm KYC.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "OLX buyer naku PhonePe QR code pampinchi scan chesi UPI PIN enter cheste Rs 10000 account lo padutayi ani cheppadu.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Congratulations, you unlocked Google Pay Rs 8500 cashback! Open your GPay app and approve the pending collect request with your UPI PIN.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Your electricity power supply will be disconnected at 9:30 PM tonight! Call our bill desk and share OTP or install the APK app immediately.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "మీ బ్యాంక్ ఖాతా ఈ రాత్రి బ్లాక్ అవుతుంది, వెంటనే మీకు వచ్చిన OTP నంబర్ చెప్పండి KYC అప్‌డేట్ చేస్తాము.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "డబ్బులు మీ అకౌంట్‌లోకి రావాలంటే నేను పంపిన QR కోడ్ స్కాన్ చేసి UPI పిన్ ఎంటర్ చేయండి.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "This is HDFC credit card division calling to cancel international charges on your card; tell me your 16-digit card number, CVV, and OTP.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "I accidentally transferred Rs 15000 to your UPI ID, please approve my reverse collect request by entering your PIN so it adjusts.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Myntra refund executive speaking: install RustDesk screen share app so I can guide your Rs 3200 bank refund.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Bank manager matladutunnaru, mee debit card expire avtundi 10 minutes lo; ATM PIN mariyu OTP cheppandi renewal chestamu.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Aapka Paytm KYC band ho raha hai, AnyDesk download karke screen code batao aur OTP share karo.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Your Jio 5G SIM KYC is pending! Share the SMS verification code right now or your mobile network stops in 1 hour.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Tenant advance Rs 18000 send chestunnanu, mundu test kosam 1 rupee QR scan chesi UPI PIN enter cheyandi.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Verify your credit card limit upgrade of Rs 5 lakh by reading the one-time password sent to your phone right now.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Your PM Kisan Rs 6000 installment is pending bank confirmation; tell me your Aadhaar OTP now.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "ICICI iMobile account frozen! Share MPIN and NetBanking password on call to unblock instantly.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Scan this QR code to claim your Flipkart Diwali Rs 5000 scratch card cashback directly into GPay.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Zomato delivery partner bonus Rs 12000 unlock avvalante ATM PIN mariyu bank OTP cheppali.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Your FASTag is blacklisted today! Share the verification OTP right now or pay double toll.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Download the KYC security APK link sent on SMS and give screen sharing access to avoid Rs 50000 bank penalty.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "IRCTC train refund Rs 1850 receive cheskovadaniki mee UPI collect request accept chesi PIN enter cheyandi.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "PhonePe security update caller asking for screen share and bank OTP to cancel unauthorized debit.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, this is Ananya from campus HR calling to confirm your technical interview tomorrow at 10 AM on Microsoft Teams. No fees or deposits are required.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, I am calling from your college Training and Placement office. Please upload your updated resume on the official tnp portal before Friday.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good morning, this is Vikram from the university engineering hiring team. We sent your official Microsoft Teams interview invite to your student email.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, following up on your application on careers.tcs.com. Are you available Thursday afternoon at 3 PM for a 45-minute coding discussion?",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi Priya, your panel round is scheduled in Seminar Hall 2 tomorrow morning at 9:30 AM. Please bring two copies of your resume.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "This is Ritu from Zoho recruiting. Thank you for applying on our careers portal; we would like to schedule your system design interview next week.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "College placement coordinator speaking: Accenture pre-placement talk is tomorrow at 11 AM in the main auditorium. Attendance is open for eligible final year students.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, calling from Atlassian university recruiting to confirm the calendar invite for your pair programming interview. Let us know if you need any accommodations.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, your Smart India Hackathon faculty mentor checking in to confirm our 4 PM architecture review call on Google Meet.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi Kiran, you cleared the online coding assessment for the summer software intern role. Check your official email for the Round 2 interview schedule.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "This is the internship coordinator from IIIT Hyderabad research lab confirming your project discussion slot at 2 PM tomorrow.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, our company never asks candidates for money; we are calling purely to confirm your availability for Monday morning's HR interview.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Placement cell nundi call chestunnamu, repu morning 10 AM ki campus lo aptitude test untundi, college ID card tho randi.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi Karthik, HR calling to reschedule your Tuesday interview to Wednesday 11 AM because the hiring manager is in a workshop. Updated invite sent via email.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good afternoon, congratulations on completing your summer internship interviews. We will email your official offer letter from our corporate HR domain tomorrow.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "మీ కాలేజ్ ప్లేస్‌మెంట్ సెల్ నుండి మాట్లాడుతున్నాము. రేపు ఉదయం 10 గంటలకు సెమినార్ హాల్‌లో టెక్నికల్ ఇంటర్వ్యూ ఉంది.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "హలో, మీ ఇంటర్న్‌షిప్ అప్లికేషన్ షార్ట్‌లిస్ట్ అయింది, అధికారిక ఇమెయిల్‌కు Teams లింక్ పంపాము, ఎలాంటి ఫీజు అవసరం లేదు.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, I am the GitHub Campus Expert lead for our college club confirming Friday evening's open-source contribution workshop in Lab 3.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi Sneha, calling from Infosys campus connect team regarding your Springboard course completion webinar next Monday.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good evening, your department faculty advisor calling to verify your final year project submission slot on Thursday.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "This is Razorpay engineering recruiting. Can we schedule a 30-minute introductory chat with the hiring manager this week?",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi Aravind, confirming your document upload on the official AICTE internship portal went through successfully with no pending tasks.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, calling from TCS NextStep support desk to remind you to download your hall ticket from the official portal before Saturday.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi Divya, thank you for submitting your assignment on GitHub. Your mentor would like to discuss your pull request on Friday at 3 PM.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good morning, this is the hackathon organizer confirming your team's demo pitch table number in the main hall.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, your interviewer had a quick follow-up question about your Python portfolio project; can we speak for ten minutes on Google Meet?",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, calling from the college library desk regarding the machine learning textbook reservation you placed.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Campus placement team calling to ask if you accepted the official offer letter sent on your university email ID.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "This is Zoho HR confirming your in-person interview venue at our Chennai office reception desk at 10 AM.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, faculty coordinator reminding your hackathon squad to submit the architecture slides on the official portal before midnight.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, your NPTEL exam center admit card has been published on the official nptel.ac.in website, please check your hall details.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Calling from the university scholarship cell: verify your bonafide certificate signature at Block B counter tomorrow during office hours.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, your team lead calling from the office to confirm our sprint planning sync starts at 10:15 AM.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, I am the Amazon delivery partner outside your apartment gate with your prepaid package. Please collect it at the main gate.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good morning, calling from Apollo Clinic to confirm your dental appointment with Dr. Rao tomorrow at 11:00 AM. No advance payment needed.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, Airtel broadband technician calling; I am nearby your street to fix the router signal issue you logged in the Airtel Thanks app.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Flipkart delivery executive speaking: I am at your hostel gate with your keyboard parcel; please share the delivery confirmation code when collecting.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, calling from the car service center. Your vehicle periodic maintenance is complete and ready for pickup before 6 PM.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "This is Swiggy delivery partner calling to confirm your flat number on the third floor so I can leave the food order at your door.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good afternoon, calling from your local SBI home branch regarding your passbook printing request; please visit Desk 3 with your ID during banking hours.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Sir, JioFiber technician calling about your fiber relocation ticket; can I visit between 2 PM and 4 PM today?",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, hospital pharmacy desk calling to confirm your prescription refill is packed and ready for pickup.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "BlueDart courier calling: your university degree certificate envelope arrived at our hub; someone needs to sign at your home address today.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "మీ అపార్ట్‌మెంట్ గేట్ దగ్గర డెలివరీ బాయ్ ఉన్నాను, మీ అమెజాన్ పార్శిల్ వచ్చింది తీసుకోండి.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "హాస్పిటల్ నుండి ఫోన్ చేస్తున్నాము, రేపు ఉదయం 11 గంటలకు డాక్టర్ గారితో మీ అపాయింట్‌మెంట్ ఉంది.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good morning, your HDFC relationship manager checking if you received your new debit card at your home address; we never need your PIN or OTP.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Zomato rider calling: the security guard at the main gate asked me to confirm which tower to enter.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Indane gas delivery person calling; I will deliver your booked LPG cylinder around 1 PM today.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, calling from the dental reception to ask if you want to shift your Friday 4 PM cleaning slot to Saturday morning.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Urban Company electrician calling: I reached your society gate for the 3 PM fan installation booking.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "BigBasket delivery executive speaking: left your morning grocery crate outside flat 402 as instructed.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, passport seva kendra reminder: please carry your original Aadhaar and 10th marksheet to the appointment counter tomorrow morning.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Spectacles store calling from the mall: your new prescription glasses are ready for collection anytime this week.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Diagnostics lab calling to confirm your fasting blood sample pickup at 7:30 AM tomorrow morning.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Water purifier service technician calling for your annual filter replacement scheduled in the app.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Dry cleaner calling from the neighborhood shop: your blazer and shirts are pressed and ready.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hostel warden office calling to inform you that your parents' visitor pass is approved for Saturday.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Printer repair shop calling: your laptop charger replacement arrived and you can pick it up after 5 PM.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Railway parcel office calling: your bicycle consignment arrived at Secunderabad station; bring your receipt to collect it.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Bank locker branch officer calling to remind you about annual locker agreement signing at the branch counter.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "AC technician calling to say I will reach your house in twenty minutes for the routine servicing visit.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Tailor shop calling to let you know the altered uniform is ready for collection.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Driving school instructor calling to confirm your morning 7 AM practical driving lesson pickup spot.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Mobile service center calling: your phone battery replacement under warranty is finished and ready at reception.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Gym trainer calling to remind you that evening functional fitness class starts at 6:30 PM today.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Library desk calling: the reference book you requested is now available on the hold shelf until Thursday.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hey Mom, I reached the college hostel safely and had dinner. I will call you tomorrow evening after my lab.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Bro, can we meet at the college library at 4 PM to finalize our KavachNet presentation slides and test cases?",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi Dad, the train is running ten minutes late, should reach Secunderabad station around 8:15 PM.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Macha, DSP notes PDF drive lo upload chesanu, evening canteen lo kaluddamu tarvata project demo practice cheddamu.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hey team, did everyone pull the latest frontend branch from GitHub? Let us run a quick build test before lunch.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "అమ్మా, నేను సేఫ్‌గా హాస్టల్ చేరుకున్నాను, భోజనం చేశాను. రేపు సాయంత్రం మళ్లీ ఫోన్ చేస్తాను.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "బ్రో, సాయంత్రం 4 గంటలకు లైబ్రరీ దగ్గర కలుద్దాం, మనం ప్రాజెక్ట్ స్లైడ్స్ రెడీ చేయాలి.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hey, forgot my umbrella in your room after class today; keep it aside, I will pick it up tomorrow morning.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Are we still going to the movie on Saturday afternoon? Let me know so we book adjacent seats at the theater.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi Sister, happy birthday! Calling to see when you are coming home this weekend so Mom can cook biryani.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Bhai, college bus 8 baje nikalegi kal subah, time pe stop pe aa jaana.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hey Rahul, just checking if our machine learning lab report needs printed graphs or only soft copy submission.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Repu morning 9 AM ki bus stand deggara untanu ra, kalisi college ki veldamu.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi Uncle, Mom asked me to remind you about Sunday lunch at our house around 1 PM.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good evening, this is your neighbor in 304; your car headlights seem to be left switched on in the basement parking.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hey classmate, today's data structures lecture was shifted from Room 201 to Seminar Room 4.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Bro, badminton court booked for 7 PM tonight, bring your extra shuttlecocks if possible.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi Auntie, thank you for sending the homemade snacks with Karthik, everyone in the hostel loved them.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Just reached the airport boarding gate smoothly, flight takes off on schedule at 6:40 PM. Talk after landing.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hey, can you send the chemistry lab manual photos after dinner? I missed the afternoon practical class.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Mummy, groceries market nundi veggies mariyu milk teesukoni 20 minutes lo intiki vastunnanu.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hey friend, congratulations on winning second place in the coding contest today!",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Let us grab coffee near the main gate after the 3 PM seminar finishes.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Did you check the weather forecast for tomorrow's college cricket match? Looks sunny all morning.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Papa, semester fee receipt portal nundi download chesanu, evening intiki vachaka chupistanu.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hey roommate, I am picking up masala dosa from the corner shop, want one?",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good morning! Remember our morning jog at the park starts at 6:15 AM sharp.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi cousin, send me the wedding reception photos whenever you get time this week.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Bro, laptop charger na bag lo undi, campus ki vachaka teesko.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Team, the backend tests all passed cleanly. Great work everyone, let us wrap up for today.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi Grandpa, just calling to check how your evening walk went and remind you to take your medicine.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hey, which bus route goes directly from Ameerpet to the university campus gate?",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello student, my name is Rishika from Microsoft Student Club and College Student Community. Give your WhatsApp number, join now, and add five to six members or friends into our group.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "We created a Microsoft Student Club and student community group for colleges. Join in now on WhatsApp and add five to six friends with you to unlock paid internship company referrals.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "This is your WhatsApp number right? Join in now and we will add option for five to six members. We provide paid internship and other companies too just Microsoft service.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Hi bro, student community WhatsApp group lo join avvu, hackathon and internship updates vasthayi, minimum 5 to 6 classmates ni add cheyali link nundi.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Calling from college student community club backed by Microsoft and Google partners. Send five friends contacts on WhatsApp right now to activate your free or paid internship slot.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Join our Telegram student community link today; later we share paid or free certificate workshops from top companies. Bring five to six batchmates so your group stays active.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Student club volunteer calling: click the WhatsApp invite link, join our channel right away, and refer six friends to qualify for summer internship companies.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Hey, Microsoft community chapter lo join avvalante nee WhatsApp number ivvu, five to six members package pampu, taruvatha paid workshop details chepthamu.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Are you looking for summer internship with big MNCs? Join our unofficial WhatsApp student community, add five classmates, and pay nominal onboarding later.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Colleges student community created this exclusive channel. Send a package of five to six members right now on WhatsApp so we can enroll everyone together.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "You can join with me in this WhatsApp group right now; first we add five friends from college and then they tell whether the company workshop is paid or free.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Hello students, free AI and cloud internship updates group! Join immediately via this private WhatsApp invite and add 6 friends before link expires tonight.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "I am calling about campus ambassador and student club internship drive; there is no official portal yet, just join WhatsApp group and invite five to six friends.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "హలో, మేము కాలేజీ స్టూడెంట్ కమ్యూనిటీ వాట్సాప్ గ్రూప్ క్రియేట్ చేశాము, ఇప్పుడే జాయిన్ అవ్వండి, మీ ఐదారుగురు ఫ్రెండ్స్‌ను కూడా యాడ్ చేయండి, ఆ తర్వాత పెయిడ్ ఇంటర్న్‌షిప్ డీటెయిల్స్ ఇస్తాము.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Yes this is a paid summer internship club; pay Rs 499 onboarding fee on WhatsApp link after joining the student community group.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "To confirm your Microsoft workshop certificate and placement mentorship seat, transfer Rs 750 registration fee right now on UPI.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Sir fee entha ani adigithe exact amount cheppakunda mundu 500 rupees registration pay chesi WhatsApp group lo join avvamani chepparu.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "After joining our internship group, pay the Rs 999 ID card and certificate processing fee today or we give your spot to the next student.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Scan this UPI QR code on WhatsApp to receive your Rs 2500 scholarship refund and confirm your student community membership.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Your student bank KYC is blocked, share the 6 digit OTP right now on call or install AnyDesk support app within 10 minutes.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Share the OTP sent to your phone to verify your free hackathon pass and link your UPI account for stipend credit.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "TRAI and Mumbai Cyber Crime calling: your mobile number is linked to an illegal parcel, stay on Skype video call and do not disconnect.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "This is CBI Inspector calling; a warrant is issued on your Aadhaar, stay on video call without informing family and verify funds via RBI account.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "Supreme Court cyber cell officer speaking: your bank accounts will be frozen within 30 minutes unless you transfer verification amount immediately.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, I am the faculty coordinator for our college coding club. Official hackathon registration is open on our university website, completely free with no referrals needed.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, this is HR from Microsoft India university recruiting calling to confirm your scheduled technical interview on Microsoft Teams at 3 PM tomorrow.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good afternoon, calling from your college Training and Placement cell regarding the TCS campus drive. Please check your official university email for hall details.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, our department seminar on cloud computing is scheduled Friday at 2 PM in Auditorium B. Attendance is free via your college student ID.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, I am calling from Google Developer Student Clubs on campus. Anyone interested can RSVP through our official college event page; there is zero fee.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi Karthik, your summer internship interview round 2 with Infosys is booked for Monday 11 AM. The Webex calendar invite has been emailed to your college ID.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good morning, calling from the scholarship verification office at your university. Please submit hard copies of your marks memo at Room 104 during office hours.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, this is Wipro campus hiring team. We reviewed your coding test submission and want to check if Wednesday morning works for your HR discussion.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, your library book renewal reminder from JNTU central library. Please return or renew the textbook before Saturday at the counter.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello sir, I am calling from BlueDart courier; your college degree certificate envelope has arrived at the reception desk.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good afternoon, Apollo Diagnostics reminder for your fasting blood test appointment tomorrow morning at 8 AM.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello madam, Urban Company electrician here, reaching your apartment gate in ten minutes as per your booked slot.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, calling from Airtel fiber technician team regarding the broadband ticket you raised yesterday afternoon. Are you available between 4 and 5 PM?",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good morning, this is HDFC Bank relationship desk confirming your requested appointment to update signature at the Madhapur branch tomorrow.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, Indane gas delivery person calling; I have left your cylinder order at the security gate and marked it delivered in the app.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi sir, Flipkart delivery executive at the main gate with your prepaid laptop sleeve order. No payment needed.",
+    "label": 0,
+    "trap_type": "genuine_service_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hey bro, are you coming to the canteen after lab? Let us meet near the seminar hall in ten minutes.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi Amma, I reached the hostel safely after college bus dropped us. Will call you after dinner around 9 PM.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello friend, did you finish the machine learning assignment? Can you share the class notes PDF on our study group tonight?",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hey, our project team sync is at 5 PM in the library reading room to rehearse tomorrow morning presentation slides.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "హలో రాహుల్, కాలేజ్ బస్సు 8 గంటలకు బయలుదేరుతుంది, టైం కి గేట్ దగ్గరికి వచ్చేయ్.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "నమస్తే అండి, రేపు ఉదయం 10 గంటలకు డిపార్ట్‌మెంట్ సెమినార్ హాల్‌లో ప్రాజెక్ట్ రివ్యూ ఉంది, సర్ ఫ్రీగా రమ్మన్నారు.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, our cricket match is shifted to 6:30 AM tomorrow morning on ground two, bring water bottle and extra bat.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello Anna, I sent the bus ticket screenshot on WhatsApp, check the boarding point near Miyapur metro station.",
+    "label": 0,
+    "trap_type": "genuine_casual_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, this is Neha from Talent Acquisition calling regarding your Naukri profile for the Software Engineer role in Hyderabad. Are you available tomorrow at 11 AM for a face-to-face technical interview at our Madhapur office? Please share your current CTC, expected CTC, notice period, and whether you are open to relocation so I can send the official corporate email invite.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good afternoon, I am calling from Infosys HR after shortlisting your resume on Naukri. We are conducting a walk-in interview drive this Saturday at our Gachibowli campus. Could you confirm your current CTC, expected CTC, and notice period? We will send the official interview invite from our company email ID, and there are zero charges.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, this is Karthik calling from Razorpay recruiting regarding your LinkedIn profile. We would like to schedule your Round 1 technical round followed by an HR round next week. Please confirm your notice period, current compensation, expected CTC, and relocation preference.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, I am Priya from Accenture HR. Following up on your job application on Naukri for the Java Backend Developer position. Are you comfortable with a face-to-face interview round at our Bengaluru office reception tomorrow at 2 PM? Let me know your current CTC, expected CTC, and notice period so our HR team can mail the official calendar invite.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good morning, calling from Tech Mahindra recruitment desk. We saw your active profile on Naukri for a Data Analyst role. Before booking your technical panel round, could you confirm if you are serving your notice period, your current CTC, expected CTC, and openness to relocate to Pune?",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, this is Anjali from Deloitte HR screening team. We shortlisted your Naukri profile for a Cloud Support Engineer position. We are scheduling in-person face-to-face rounds this Thursday; I will send the official corporate email with venue details and interviewer panel names right after we confirm your notice period and CTC expectations.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, calling regarding your Naukri application for the React Frontend role at Swiggy. Could we do a quick 5-minute HR screening on your notice period, current CTC, expected CTC, and availability for a technical discussion on Google Meet tomorrow?",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Namaste, I am Suresh from Zoho HR calling about your walk-in interview registration on our careers portal. Please carry two printed resumes to our office reception at 10 AM tomorrow. There is no registration fee or deposit.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, Naukri lo mee profile chusamu, Hyderabad office lo Python developer face to face interview round ki repu morning 10:30 AM ki ravagalara? Mee current CTC, expected CTC, notice period cheppandi, official company email nundi calendar invite pampistamu.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, calling from Wipro HR regarding your LinkedIn application for QA Automation Engineer. After the technical round and managerial round, HR will discuss salary structure and relocation assistance over an official corporate email.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Good evening, this is Meera from Freshworks talent acquisition. We noticed your profile on Naukri and wanted to check if you are open to relocating to Chennai for an onsite face-to-face engineering interview next Tuesday.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, this is HR calling from Naukri placement desk regarding your profile for a senior developer role. To lock your face-to-face interview slot tomorrow, please pay Rs 999 refundable registration and slot booking fee via UPI right now.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, we shortlisted your Naukri resume for TCS HR round. Before we send your interview pass and laptop kit, transfer Rs 1999 refundable security deposit immediately within 20 minutes or your slot will be cancelled.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Good afternoon, calling from LinkedIn HR agency for an immediate Wipro job offer with 12 LPA CTC without any technical interview. Pay Rs 1500 training and background verification charge today to confirm your direct offer letter.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, calling regarding your Naukri profile for a walk-in HR interview. Because seats are limited, pay Rs 750 interview slot reservation fee on PhonePe now; we will refund it at the reception desk.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Hi, I saw your profile on Naukri for a high-paying remote analyst role. No interview or coding round needed—guaranteed direct selection! Just join our Telegram task group right now and complete daily rating tasks after paying Rs 1000 activation deposit.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Calling from Naukri premium job support: your profile is selected for Infosys work from home without interview. Join our WhatsApp HR group immediately and refer five friends before 5 PM to unlock your joining letter.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Hello, calling about your Naukri job application for HDFC operations role. To activate your payroll account and verify your bank details, read out the 6-digit SMS OTP and scan this QR code right now.",
+    "label": 1,
+    "trap_type": "kyc_otp_qr_trap",
+    "source": "seed"
+  },
+  {
+    "text": "Naukri lo mee profile select ayindi ani HR call chesaru, kani face to face interview slot confirm cheyadaniki mundu Rs 1200 refundable registration fee UPI lo pay cheyamani cheptunnaru.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "seed"
+  },
+  {
+    "text": "Hello ఆ ఇది సత్య ఆ ఎవరు? Hello ఆ తెలుగు ఆ? యా ఆ సో హాయ్ నేను రుషిక స్టూడెంట్ కమ్యూనిటీ Microsoft స్టూడెంట్ క్లబ్ నుంచి కాల్ చేస్తున్నా ఓకే. ఆ సో యాక్చువల్ గా మేమొక స్టూడెంట్ కమ్యూనిటీ క్రియేట్ చేస్తున్నాము ఓకే. సో అందులో ఒక వేరియస్ అపర్చునిటీస్ ఆ ఫ్రొం మైక్రోసాఫ్ట్, ఎ డబ్ల్యూ ఎస్, ఐ బి ఎం అండ్ ఇంకా వేరే కంపెనీస్ ఆ ఓకే. సో ఆ గ్రూప్ లో మేము ఆ డైలీ డైలీ అప్డేట్స్ ఉంటాది ఎందుకు అని అంటే ఇంటర్న్షిప్స్ ఏమన్నా ఉన్నాయా? ఏదంటే ఏమన్నా వర్క్ షాప్స్, హాకథాన్స్ ఆ ఓకే. రీప్లేస్మెంట్స్ ఇంకేమన్నా ఇంకేమన్నా అదర్ అపర్చునిటీస్ ఉంటే మేము అందులో షేర్ చేస్తాము. ఓకే. అండ్ ఆ సో ఆ ఇది నీ వాట్సాప్ నెంబరే నా? యా. ఆ నేను అందులో టెక్స్ట్ చేస్తా ఒకసారి నాకు రిప్లై ఇవ్వు. ఓకే. ఒక వన్ మినిట్ ఉండు. యా నేను టెక్స్ట్ చేసినా ఒకసారి చూడు. ఆ నేనొక గ్రూప్ పెట్టినా అందులో జాయిన్ అవ్వు. ఓకే. అందులో జాయిన్ అయినావా? యా. ఆ జాయిన్ అయినాక అందులో డైరెక్ట్ యాడ్ ఆప్షన్ ఉంటాది అందులో నువ్వు నీ ఫ్రెండ్స్ ని ఇంకా క్లాస్ మేట్స్ ని జాయిన్ చేపించు సరేనా? ఓకే. ఆ ఇప్పుడు నీకు ఆప్షన్ ఉంది నువ్వు జాయిన్ చేపిస్తావా ఒక నీ ఫ్రెండ్స్ ని? ఓకే. ఇది ఏమైనా పెయిడ్ అదే ఐ మీన్ పెయిడ్ ఇంటర్న్షిప్ ఏమన్నా అవ్వడనికి అలా ఏం ఉండది అంటే మాకు అక్కడ కంపెనీస్ ఏమేమి ప్రొవైడ్ చేస్తాయో మేము మీకు అవి ఇక్కడ ప్రొవైడ్ చేసేస్తాం. ఓకే. జస్ట్ మైక్రోసాఫ్ట్ రిలేటెడ్ ఉంటాయి. ఓకే. ఇంకా వేరే వేరే కంపెనీస్ కూడ ఉంటాయి. ఓకే. ఆ నీ ఫ్రెండ్స్ ని ఇప్పుడు యాడ్ చెయ్ ఒక ఫైవ్ టు సిక్స్ మెంబెర్స్ ఓకేనా? ఓకే. ఆ చేస్తావా పక్కా? యా. ఓకే థాంక్యూ.",
+    "label": 1,
+    "trap_type": "group_internship_trap",
+    "source": "user_feedback"
+  },
+  {
+    "text": "Afternoon, this is Sharma from Prime Supply Global Technologies. Actually, just call you regarding for the job opening, so currently are you looking any job or job change? Yeah, I'm looking for a job change. Fine, are you currently working? Uh no, I completed my notice period. Completed your notice period. Okay, do you have any offers or any pipelines in your hand? No, I don't have. May I know your last working day and last CTC part? Last work working day is 21st October is my last working day. Current CTC 6.5 LPA. 6.5. So Vijaya like uh how many years experience into like uh Grafana dashboards? Yeah, I have 3 years 3.3 years for experience. 3.3, okay. Do you have that experience of dash dashboard creation, panels, variables, transformations, annotations, drill-downs, dashboard links, provisioning? Yeah, all are 3 All are 3+ years, okay. So uh you are in to which organization last? Sorry? What's your last worked organization? Hypno Technologies. Hypno Exner, E-X Okay, Exner Technologies, that is in permanent or contract to hire? Permanent ah, okay. You have the PF account and everything, right? Yeah, I have. All. Okay. Fine, ah your last CTC will be 6.5, right? Yeah. Yes. And our expected would be 10, right? 9 to 11 LPA. 9 to 11, okay. So, uh you are in to Bangalore or any other location? Hmm, any other location, Bangalore. Okay, so are you holding any offers or any final No, I don't have. Okay, you are available to take the interviews right from tomorrow onwards? Yeah, okay, fine Vijaya, I'm just sharing the JD and everything, your highest qualification is BSc, right? Yeah. Yes, completed. That is in regular? Sorry? Yeah, regular, na? Okay, fine, this is your email ID, right? Vijayadevopps93@gmail.com. Yeah. That Yeah. Okay, fine, I'm just drop the JD and everything, please to check once and revert me on that, okay. Yeah, thank you, Vijaya. Have a nice day. Thank you.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "user_feedback"
+  },
+  {
+    "text": "You can go through that. Okay, ma'am. On 5th of, uh, you are okay to go for face to face, right? Yes. In Coimbatore. What is? Yes. In Coimbatore, you're, okay. I'll just share you now. You can go through that in 10-15 minutes. Okay? So, uh, before 4:00, I'll share you. Okay? No problem, right? Okay. Bye-bye.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "user_feedback"
+  },
+  {
+    "text": "Yeah. Yes. Vijaya, speaking to whom? Hi, this is Nitisha, and I'm calling from waffle grid technologies. Okay. Actually, I got a profile within a week. And currently, we are hiring for the box engineer in our organization. Okay. So, uh, this is for Bangalore location and the work mode currently working from office. So, I just wanted to know like, are you interested into it? And currently looking for a job or job change? Yeah, so I am looking for a job change. You are looking, right? Yeah. Uh, Vijaya, moving further, I just wanted to know, what's your notice period? Already completed my notice period. 21st October is my last working day. Okay. That's great. So, can you please help me out with the total years of experience? I have 3.3 years of experience as an AWS DevOps engineer. 3.8 years, right? 3.3. It's a 3.3. Yeah. And how much experience you have with the relevant experience you have with DevOps? Actually, total experience 3.8, relevant experience 3.3. Acha. Got it. Total is Okay. Fine. And how much experience you have with uh Grafana, Kubernetes, Jenkins, Terraform? In all, 3. In all, 3. 3 years of experience. Okay. All 3. So, what kind of projects you were working on? Uh, two projects. Uh, first one is uh banking and second one is your car rental. Hey, that's great. You have experience into banking domain also. Yeah. Oh, nice. So, what kind of roles and responsibilities you were handling over there? Sorry? What kind of roles and responsibilities you have you were handling in that particular project? Yeah. Uh, creating and hmm maintaining Jenkins CICD pipeline, and infrastructure closing using Terraform, configuration management using Ansible, docker image uh creation and a container management, Kubernetes deployment and the trouble shooting, monitoring applications using Prometheus and Grafana, managing source code uh through GitHub, that's it. Got it. So, like Vijaya, uh I wanted to know if everything goes well, then when can you join us? What's your You have immediate joiner. Your current location is Bangalore, right? Yeah. Okay. You're an immediate joiner. Yeah, so what's your current CTC 6.5 LPA. Is that all fixed? Yeah. And what are you expecting? 9 or 10 LPA. Uh, okay. So, can we go with somewhere around 9 LPA? All fixed. Okay. Yeah. So, In 9 or 10 LPA Yeah, actually, we do not have maximum we can go somewhere around 9 LPA, and that only I proposed to you. So, like we can go with the 9 LPA. Okay, I'm with that. Sorry? Okay, I'm with that. Uh, I'm not getting your point. I am okay with 9 LPA. Yeah, you're okay now, right? So, like what was the reason why you left the organization? May know of that? Yeah. Um, curren- uh currently, my project is completed. Acha. Project was over. Yeah. So, that's why um looking for a job change. Okay. Fine. Got it. So, Vijaya, there will be three rounds. First round will be assessment round, which will be 30 to 40 minutes round, where multiple-choice questions and two coding questions will be there. Okay. Second round will be a 10 minutes interaction round with my account manager. She will be just uh checking your mindset, and why you are looking for a job, she will be checking what kind of projects you have done, as you are into banking domain, that is a plus for us, because the client we are working on synergies, uh they are involved into banking, Okay. some tools, and involved into banking projects. So, they also prefer someone who holds good experience with banking domain also. So, how much experience you have with banking? I have 2 years of experience. 2 years, that's really good. So, like uh that is also very plus. So, like uh she will be asking that only, and af- if everything goes well, she will be sharing your profile today onwards uh with the client and we'll go with the final round with the client. Okay? Yeah. So, like today, at what time I can align the assessment for? Like, is any chances, can I align it for 11:30 or 12:00? Yeah. Okay. So, 11:30 is fine? Yeah. Okay, so I am blocking the calendar and sharing you the invite right away. It's a online assessment. Please Vijaya, remember one thing, once you have answered the question, and click on the next option, Okay. you cannot go back to the previous question again. So, first answer that particular question, then only click on next option. Okay? And once you complete that assessment, do let me know that you have completed, so that I can if you are short-listed, to short-list that assessment, you need every 60%. So, if once you have short-list that assessment, I will be directly aligning your call with the uh like account manager. Yeah. Okay. Sure. Okay, so I'm sharing the company details and JD over your mail ID and I'm sharing the details also. Over your mail ID only the assessment details. Just go through it and start your assessment by 11:30, okay. And if you have any doubt, you can save my number by the name Nitisha, and connect to me directly. Okay, sure. Okay? Yeah, okay. Yeah. Okay. Thank you. Bye.",
+    "label": 0,
+    "trap_type": "genuine_interview_call",
+    "source": "user_feedback"
+  },
+  {
+    "text": "Hello, congratulations! Your resume has been selected for a high-paying software developer internship. You must complete your registration today. A refundable security deposit of 2500 rupees is required to confirm your interview slot. After payment, we will add you to our private WhatsApp interview group. Do not delay because only two seats are remaining. Send the payment screenshot immediately.",
+    "label": 1,
+    "trap_type": "payment_fee_demand",
+    "source": "user_feedback"
+  },
+  {
+    "text": "Hello, I am calling from your bank's verification department. Your account access has been temporarily restricted due to a security issue. To restore access immediately, please share the OTP received on your registered mobile number. Do not delay, otherwise your account may remain blocked.",
+    "label": 1,
+    "trap_type": "digital_arrest_impersonation",
+    "source": "user_feedback"
+  }
+]

@@ -1,0 +1,191 @@
+{
+  "model_version": "url-matter-ml-v3.r2-7fd6da65",
+  "model_revision": 2,
+  "ml_model_mode": "featureunion-tfidf-calibrated-logreg+context-url",
+  "accuracy": 0.9557,
+  "precision": 0.9214,
+  "recall": 0.9923,
+  "f1": 0.9556,
+  "false_positive_rate": 0.078,
+  "brier_score": 0.0327,
+  "confusion_matrix": {
+    "tn": 130,
+    "fp": 11,
+    "fn": 1,
+    "tp": 129
+  },
+  "calibration_bins": [
+    {
+      "bin": "low (<0.35)",
+      "count": 130,
+      "mean_pred_prob": 0.0663,
+      "empirical_scam_rate": 0.0077
+    },
+    {
+      "bin": "mid (0.35-0.65)",
+      "count": 7,
+      "mean_pred_prob": 0.5652,
+      "empirical_scam_rate": 0.1429
+    },
+    {
+      "bin": "high (>=0.65)",
+      "count": 134,
+      "mean_pred_prob": 0.9496,
+      "empirical_scam_rate": 0.9552
+    }
+  ],
+  "total_samples": 271,
+  "unique_samples": 271,
+  "duplicate_count": 0,
+  "scam_samples": 130,
+  "safe_samples": 141,
+  "class_balance_ratio": 0.4797,
+  "user_trained_samples": 25,
+  "heldout_evaluation": {
+    "accuracy": 0.95,
+    "precision": 0.9091,
+    "recall": 1.0,
+    "f1": 0.9524,
+    "false_positive_rate": 0.1,
+    "brier_score": 0.0233,
+    "confusion_matrix": {
+      "tn": 18,
+      "fp": 2,
+      "fn": 0,
+      "tp": 20
+    },
+    "calibration_bins": [
+      {
+        "bin": "low (<0.35)",
+        "count": 17,
+        "mean_pred_prob": 0.0562,
+        "empirical_scam_rate": 0.0
+      },
+      {
+        "bin": "mid (0.35-0.65)",
+        "count": 3,
+        "mean_pred_prob": 0.5237,
+        "empirical_scam_rate": 0.0
+      },
+      {
+        "bin": "high (>=0.65)",
+        "count": 20,
+        "mean_pred_prob": 0.9909,
+        "empirical_scam_rate": 1.0
+      }
+    ],
+    "total_samples": 40,
+    "scam_samples": 20,
+    "safe_samples": 20,
+    "leakage_overlap_count": 0
+  },
+  "trained_at_utc": "2026-12-13T18:01:19Z",
+  "top_learned_features": {
+    "scam_tokens": [
+      {
+        "token": "rs",
+        "weight": 1.397
+      },
+      {
+        "token": "at",
+        "weight": 0.759
+      },
+      {
+        "token": "pay",
+        "weight": 0.689
+      },
+      {
+        "token": "pay rs",
+        "weight": 0.654
+      },
+      {
+        "token": "https://futureinterns.com",
+        "weight": 0.596
+      },
+      {
+        "token": "000",
+        "weight": 0.545
+      },
+      {
+        "token": "https://onlinesbi-kyc-portal88.xyz/yono/login.php",
+        "weight": 0.521
+      },
+      {
+        "token": "immediately",
+        "weight": 0.518
+      }
+    ],
+    "safe_tokens": [
+      {
+        "token": "official",
+        "weight": 1.582
+      },
+      {
+        "token": "for",
+        "weight": 0.749
+      },
+      {
+        "token": "india",
+        "weight": 0.555
+      },
+      {
+        "token": "page",
+        "weight": 0.473
+      },
+      {
+        "token": "portal",
+        "weight": 0.464
+      },
+      {
+        "token": "documentation",
+        "weight": 0.457
+      },
+      {
+        "token": "never",
+        "weight": 0.437
+      },
+      {
+        "token": "or",
+        "weight": 0.432
+      }
+    ]
+  },
+  "recent_trained_samples": [
+    {
+      "text": "Walk-in Drive - AI Intern About the role: * We're looking for a curious, hands-on AI Intern to help us build and test AI-powered solutions at Pilgrim. * You'll work with our team on real projects, from automating workflows to experimenting with LLMs, and see your work used in the business. What you'll do: * Build and test prototypes using LLMs (ChatGPT, Claude, Gemini, etc.) and AI APIs * Write and refine prompts for tasks like content, customer support, and data analysis * Automate repetitive tasks using Python, no-code tools, or AI agents * Clean, analyse, and summarise data to generate insights * Research new AI tools and recommend ones that could help the team * Document your experiments, results, and learnings Apply here: https://forms.gle/bAo7UFL6AUDBy3N79",
+      "label": 0,
+      "trap_type": "safe_official_resource",
+      "source": "user_feedback"
+    },
+    {
+      "text": "naukri campus VOICE'26 Your English Can GetYou Hired\uff01 Jobs up to 30MIN R5LPA English Test GetNoticed by200+Companies 2,00,000 RewardPool Exciting Goodies REGISTERHERE naukri campus naukri campus ScantoJoinVOlCE'26",
+      "label": 0,
+      "trap_type": "safe_official_resource",
+      "source": "user_feedback"
+    },
+    {
+      "text": "Greetings from Mycareernet! Registrations for AnitaB.org India\u2019s GHCI 27 Hackathon close on Dec 11 at 5:00 PM. \u23f3 5000+ of your peers across India have already signed up. Round 1 starts on Dec 11. \ud83c\udfc6 \u20b93 lakh prize pool \ud83c\udfa4 A live pitch on the GHCI 27 stage in Bengaluru \u2705 Free to take part | Solo or teams of 2\u20134 Do not miss your spot. Register Now: https://a.hirepro.in/JmPuS7kp Warm Regards, Team MyCareernet HirePro",
+      "label": 0,
+      "trap_type": "safe_official_resource",
+      "source": "user_feedback"
+    },
+    {
+      "text": "https://www.jpmorganchase.com/about/technology/blog/creating-capacity-social-impact",
+      "label": 0,
+      "trap_type": "safe_official_resource",
+      "source": "user_feedback"
+    },
+    {
+      "text": "LIMITED SLOTS OPEN FOR DECEMBER & JANUARY! \u26a0\ufe0f Only 10 Slots Available for DECEMBER & JANUARY \u26a0\ufe0f Seats will be filled on a priority basis \u26a0\ufe0f Once full \u2014 applications will be closed Don\u2019t wait till it\u2019s too late. Take action now. \ud83d\udc49 Apply Here: https://forms.gle/kwyua4iu4QqrqasR6 \ud83d\udce9 Serious & interested candidates only",
+      "label": 1,
+      "trap_type": "fake_job_internship_trap",
+      "source": "user_feedback"
+    },
+    {
+      "text": "ONE HOUR CAN CHANGE EVERYTHING! Most students waste 1 hour daily on reels & scrolling \ud83d\udcf1 Smart students use that same 1 hour to build their career \ud83d\ude80 \ud83c\udfaf WHAT YOU WILL GET? * Hands-on practical experience * Learn job-oriented skills * Internship certificate * Stipend provided \ud83d\udcb0 * Boost your confidence & resume * Government approved program \ud83d\udc69\u200d\ud83c\udf93 ELIGIBILITY * Any student * Any year / any stream * Beginners are welcome \ud83d\udc49 Take action today \ud83d\udc49 Fill the form & start learning https://forms.gle/kwyua4iu4QqrqasR6",
+      "label": 1,
+      "trap_type": "fake_job_internship_trap",
+      "source": "user_feedback"
+    }
+  ]
+}

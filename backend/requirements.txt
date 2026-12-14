@@ -1,0 +1,28 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.10.0
+python-multipart>=0.0.17
+
+# Phase 2 Engine 1: Real NLP Semantic Scoring & URL / WHOIS Forensics
+sentence-transformers>=3.3.0
+scikit-learn>=1.5.0
+joblib>=1.4.2
+numpy>=2.1.0
+python-whois>=0.9.4
+tldextract>=5.1.3
+
+# Phase 2 Engine 2: Computer Vision Error Level Analysis (ELA) & QR/UPI Forensics
+opencv-python-headless>=4.10.0
+pillow>=10.4.0
+
+# Phase 2 Engine 3: Voice / MP4 Call Forensics & API Speech-to-Text
+google-genai>=1.0.0
+httpx>=0.27.0
+python-dotenv>=1.0.1
+faster-whisper>=1.1.0
+imageio-ffmpeg>=0.5.1
+SpeechRecognition>=3.10.4
+pydub>=0.25.1
+# librosa>=0.10.2
+# soundfile>=0.12.1
+# pyzbar>=0.1.9

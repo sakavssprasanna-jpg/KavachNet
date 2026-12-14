@@ -1,0 +1,242 @@
+[
+  {
+    "text": "https://www.google.com/search?q=cybercrime+helpline+india",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "official_domain"
+  },
+  {
+    "text": "https://github.com/fastapi/fastapi/blob/master/docs/en/docs/index.md",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "official_domain"
+  },
+  {
+    "text": "https://cybercrime.gov.in/Webform/Accept.aspx Official NCRP cybercrime complaint filing portal.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "official_domain"
+  },
+  {
+    "text": "https://onlinesbi.sbi/personal/login.html Official State Bank of India NetBanking portal.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "official_domain"
+  },
+  {
+    "text": "https://careers.microsoft.com/v2/global/en/home.html Official Microsoft engineering jobs portal.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "official_domain"
+  },
+  {
+    "text": "http://example.org/login Documentation example server demonstrating login routing.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "benign_http_auth"
+  },
+  {
+    "text": "https://portal.mit.edu/account/verify Student SSO portal for academic term verification.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "benign_auth"
+  },
+  {
+    "text": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Authentication Developer guide explaining HTTP login and account authentication headers.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "benign_auth"
+  },
+  {
+    "text": "Dear Customer, INR 8,900.00 is credited to your Kotak Bank A/c XX5102 on 12-Dec via NEFT. Avl Bal INR 34,110.00. Kotak Bank never requests OTP or PIN.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "legit_bank_sms"
+  },
+  {
+    "text": "ICICI Bank Update: Rs 1,299.00 spent on Debit Card XX1122 at Amazon India. If not done by you, block via iMobile app or call 18001080. Never share OTP.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "legit_bank_sms"
+  },
+  {
+    "text": "Your HDFC Bank monthly credit card statement for November 2026 has been sent to your registered email. View inside HDFC MyCards; do not share CVV or OTP.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "legit_bank_sms"
+  },
+  {
+    "text": "SBI Salary Alert: Rs 52,000.00 credited to A/c XX8841 by employer payroll. Clear Bal Rs 1,14,500.20. State Bank never calls asking for NetBanking password or OTP.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "legit_bank_sms"
+  },
+  {
+    "text": "Thank you for banking with Canara Bank. Passbook e-statement downloaded successfully. Always keep your UPI PIN and OTP confidential.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "legit_bank_sms"
+  },
+  {
+    "text": "Your NASSCOM FutureSkills Prime course enrollment is active at no cost under your university MOU. Access modules via your campus SSO dashboard.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "benign_education"
+  },
+  {
+    "text": "IIT Madras NPTEL Exam Hall Ticket notification: download your admit card directly from the official Swayam NPTEL student dashboard.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "benign_education"
+  },
+  {
+    "text": "TCS NextStep Campus Update: Pre-placement talk scheduled Friday at 10 AM in Seminar Hall B. Carry your college ID card. Zero fees involved.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "benign_campus"
+  },
+  {
+    "text": "GitHub Security Notice: A new SSH key was added to your repository settings. Review authorized devices directly on github.com/settings/keys.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "benign_auth"
+  },
+  {
+    "text": "Team Standup Reminder: Please update your sprint Jira tickets before 4 PM and join the Google Meet link pinned in Slack.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "benign_work"
+  },
+  {
+    "text": "Indian Railways IRCTC info: Ticket PNR 4829104412 confirmed for Coach B3 Berth 42. Check live running status at enquiry.indianrail.gov.in.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "legit_service"
+  },
+  {
+    "text": "Python PyPI notice: Package security advisory published at https://pypi.org/security/ with upgrade notes for maintainers.",
+    "label": 0,
+    "trap_type": "safe_official_resource",
+    "category": "official_domain"
+  },
+  {
+    "text": "CRITICAL: Your SBI YONO account is frozen due to KYC non-compliance. Enter your NetBanking username, profile password, and MPIN at http://sbi-yono-kyc88.xyz/login within 30 minutes.",
+    "label": 1,
+    "trap_type": "lookalike_redirect_phishing",
+    "category": "bank_credential_phish"
+  },
+  {
+    "text": "HDFC Bank Security Alert: Your savings account has been suspended. Reply immediately with your Customer ID, NetBanking password, debit card CVV, and ATM PIN to reactivate.",
+    "label": 1,
+    "trap_type": "lookalike_redirect_phishing",
+    "category": "bank_credential_phish"
+  },
+  {
+    "text": "Urgent: Tell me the 6-digit OTP sent to your mobile right now so our merchant team can credit your Rs 9,500 refund.",
+    "label": 1,
+    "trap_type": "qr_otp_payment_trap",
+    "category": "direct_otp_request"
+  },
+  {
+    "text": "Please read out the SMS OTP you received just now to complete KYC verification and stop your account from being blocked.",
+    "label": 1,
+    "trap_type": "qr_otp_payment_trap",
+    "category": "direct_otp_request"
+  },
+  {
+    "text": "Your ICICI Bank netbanking is locked today. Click http://icici-kyc-restore.top/verify and enter your login password and OTP immediately.",
+    "label": 1,
+    "trap_type": "lookalike_redirect_phishing",
+    "category": "bank_credential_phish"
+  },
+  {
+    "text": "TRAI Final Warning: All mobile numbers linked to your Aadhaar will be disconnected in 2 hours. Stay on Skype call with Mumbai Cyber Police or transfer Rs 75,000 security deposit.",
+    "label": 1,
+    "trap_type": "lookalike_redirect_phishing",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "IndiaPost Customs Hold: Your international parcel has unpaid clearance penalty. Pay Rs 1,250 and update card PIN at http://indiapost-parcel-pay.click/clearance.",
+    "label": 1,
+    "trap_type": "lookalike_redirect_phishing",
+    "category": "parcel_phish"
+  },
+  {
+    "text": "Congrats! Selected for Data Science Paid Internship at Rs 40,000/month with no interview. Pay Rs 1,499 registration & laptop kit deposit on UPI ID internhub@ybl tonight.",
+    "label": 1,
+    "trap_type": "fake_job_internship_trap",
+    "category": "fake_internship"
+  },
+  {
+    "text": "Microsoft Student Hiring Club: Join our WhatsApp group, add 6 classmates right now, and pay Rs 599 verification fee before 9 PM to confirm your internship offer letter.",
+    "label": 1,
+    "trap_type": "fake_job_internship_trap",
+    "category": "fake_internship"
+  },
+  {
+    "text": "Free GenAI Masterclass with IBM Certificate! Limited 5 seats left—pay Rs 399 certificate release & exam portal fee right now at http://ai-cert-portal99.xyz/pay.",
+    "label": 1,
+    "trap_type": "paid_course_certificate_trap",
+    "category": "paid_course_trap"
+  },
+  {
+    "text": "Zero-fee Python AI Fellowship! To unlock your verified completion certificate and placement dashboard, transfer Rs 799 refundable portal charge.",
+    "label": 1,
+    "trap_type": "paid_course_certificate_trap",
+    "category": "paid_course_trap"
+  },
+  {
+    "text": "OLX Buyer Advance: Scan this QR code in Google Pay and enter your UPI PIN to receive Rs 14,000 instantly in your bank account.",
+    "label": 1,
+    "trap_type": "qr_otp_payment_trap",
+    "category": "qr_collect_trap"
+  },
+  {
+    "text": "Install AnyDesk and share the 9-digit screen code with our customer support agent to receive your pending Rs 3,200 cashback.",
+    "label": 1,
+    "trap_type": "qr_otp_payment_trap",
+    "category": "remote_access_scam"
+  },
+  {
+    "text": "EPFO PF Claim Alert: Your PF withdrawal of Rs 84,000 is stalled. Verify OTP and UAN password on http://epfo-claim-help.xyz/auth within 1 hour.",
+    "label": 1,
+    "trap_type": "lookalike_redirect_phishing",
+    "category": "gov_phish"
+  },
+  {
+    "text": "Income Tax Refund Approved: Claim Rs 16,420 directly to your bank by submitting debit card number, CVV, and OTP at http://incometax-refund-in.club/claim.",
+    "label": 1,
+    "trap_type": "lookalike_redirect_phishing",
+    "category": "gov_phish"
+  },
+  {
+    "text": "PhonePe Reward Won Rs 4,999! Approve the collect request on your UPI app and enter your 4-digit UPI PIN now to claim.",
+    "label": 1,
+    "trap_type": "qr_otp_payment_trap",
+    "category": "qr_collect_trap"
+  },
+  {
+    "text": "Urgent HR onboarding notice: You are selected without interview. Send Rs 2,200 security deposit via PhonePe within 30 minutes to block your remote developer seat.",
+    "label": 1,
+    "trap_type": "fake_job_internship_trap",
+    "category": "fake_internship"
+  },
+  {
+    "text": "Download SBI-KYC-Update-v4.apk from http://sbi-update-help.tk/app and submit your NetBanking MPIN immediately or your account will close tonight.",
+    "label": 1,
+    "trap_type": "lookalike_redirect_phishing",
+    "category": "apk_phish"
+  },
+  {
+    "text": "Forward the 6-digit verification OTP arriving on your phone right now so I can confirm your SIM upgrade and prevent deactivation.",
+    "label": 1,
+    "trap_type": "qr_otp_payment_trap",
+    "category": "direct_otp_request"
+  },
+  {
+    "text": "Your Axis Bank account is put on temporary hold. Share your internet banking password, OTP, and registered PAN number immediately to restore service.",
+    "label": 1,
+    "trap_type": "lookalike_redirect_phishing",
+    "category": "bank_credential_phish"
+  }
+]

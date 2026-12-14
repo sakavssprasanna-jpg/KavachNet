@@ -1,0 +1,125 @@
+{
+  "kb_name": "KavachNet Official Cybercrime & Recovery RAG KB",
+  "source_updated_at": "2026-12-13",
+  "documents": [
+    {
+      "id": "i4c_1930_golden_hour",
+      "title": "National Cybercrime Helpline 1930 — Golden-Hour Financial Fraud Reporting",
+      "organization": "Indian Cyber Crime Coordination Centre (I4C), Ministry of Home Affairs",
+      "url": "https://cybercrime.gov.in",
+      "source_type": "VERIFIED_OFFICIAL_SOURCE",
+      "last_verified": "2026-12-13",
+      "topics": ["1930", "upi", "lost money", "financial fraud", "helpline", "call 1930", "freeze", "lien"],
+      "content": "Immediately report the financial cyber fraud through 1930. The acknowledgement and transaction details can help authorities and participating banks coordinate timely action to attempt to hold or freeze the disputed funds. Lien marking or recovery is not guaranteed.",
+      "action_steps": [
+        "Immediately report the financial cyber fraud through 1930. The acknowledgement and transaction details can help authorities and participating banks coordinate timely action to attempt to hold or freeze the disputed funds. Lien marking or recovery is not guaranteed.",
+        "Keep exact transaction date/time, debited amount, 12-digit UTR/RRN reference, your bank/wallet name, and suspect UPI ID/account details ready while calling.",
+        "Save the 1930 / NCRP acknowledgement number for bank follow-up and status tracking."
+      ]
+    },
+    {
+      "id": "ncrp_cybercrime_portal",
+      "title": "Filing & Tracking Complaints on National Cybercrime Reporting Portal (cybercrime.gov.in)",
+      "organization": "I4C / National Cybercrime Reporting Portal (NCRP)",
+      "url": "https://cybercrime.gov.in",
+      "source_type": "VERIFIED_OFFICIAL_SOURCE",
+      "last_verified": "2026-12-13",
+      "topics": ["report", "cybercrime", "complaint", "ncrp", "status", "submitted", "acknowledgement", "track", "next"],
+      "content": "Citizens can submit formal financial and non-financial cybercrime complaints (including phishing, impersonation, fake job offers, extortion, and online harassment) at https://cybercrime.gov.in. After submission, the portal issues an acknowledgement number that can be used on the portal's 'Check Status' / Track Complaint workflow to monitor police/cyber cell assignment and action updates.",
+      "action_steps": [
+        "Open https://cybercrime.gov.in, choose the appropriate category ('Report Cyber Fraud' for financial loss or 'Report Other Cyber Crime' for harassment/impersonation/attempts), and upload your uncropped evidence.",
+        "If you already submitted your complaint, safely record your NCRP acknowledgement number and check status updates on https://cybercrime.gov.in under 'Track your Complaint'.",
+        "Share the NCRP acknowledgement number with your bank's fraud desk and respond promptly to verification calls from official police/cyber cell authorities (never pay any fee to speed up a complaint)."
+      ]
+    },
+    {
+      "id": "npci_rbi_utr_dispute",
+      "title": "UTR / RRN Transaction Reference & Official Bank / UPI Fraud Reporting",
+      "organization": "NPCI & Reserve Bank of India (RBI) Digital Payment Guidance",
+      "url": "https://www.npci.org.in/what-we-do/upi/dispute-redressal-mechanism",
+      "source_type": "VERIFIED_OFFICIAL_SOURCE",
+      "last_verified": "2026-12-13",
+      "topics": ["utr", "rrn", "transaction", "upi", "bank", "dispute", "refund", "chargeback", "rbi", "npci"],
+      "content": "A UTR (Unique Transaction Reference) — also shown as RRN (Retrieval Reference Number) or UPI Reference ID — is the unique bank-to-bank settlement identifier (typically 12 digits for UPI/IMPS or longer alphanumeric for NEFT/RTGS) generated for every electronic transfer. Under RBI customer protection guidelines and NPCI UPI dispute mechanisms, victims must promptly notify their bank through verified official channels (official banking app, website, or branch/official toll-free number printed on their debit card/bank site) and provide the UTR/RRN so the bank can raise a fraud dispute.",
+      "action_steps": [
+        "Copy the exact 12-digit UTR / UPI Reference ID from your UPI app transaction receipt or bank SMS/statement.",
+        "Report the disputed UTR immediately to your bank through its verified official app, branch, or customer care number (never search customer care numbers via random ads).",
+        "Obtain and keep your bank complaint / service request (SR) number alongside your 1930 acknowledgement."
+      ]
+    },
+    {
+      "id": "sanchar_saathi_chakshu",
+      "title": "Reporting Fraud Calls, SMS & WhatsApp Scams via Sanchar Saathi (Chakshu)",
+      "organization": "Department of Telecommunications (DoT) — Sanchar Saathi",
+      "url": "https://sancharsaathi.gov.in",
+      "source_type": "VERIFIED_OFFICIAL_SOURCE",
+      "last_verified": "2026-12-13",
+      "topics": ["chakshu", "sanchar saathi", "whatsapp", "phone", "call", "sms", "threatening", "job", "kyc"],
+      "content": "Sanchar Saathi's Chakshu portal (https://sancharsaathi.gov.in) lets citizens report suspected fraudulent communications received over calls, SMS, or WhatsApp — including KYC scams, impersonation of government/police officials, fake job offers, and bank/UPI lures — even when no money has been lost yet. If money was actually lost, citizens must also report immediately on 1930 and cybercrime.gov.in.",
+      "action_steps": [
+        "Report the scammer's phone number, WhatsApp handle, or SMS screenshot on Chakshu at https://sancharsaathi.gov.in.",
+        "If money was transferred or credentials were compromised, dial 1930 and file at https://cybercrime.gov.in first."
+      ]
+    },
+    {
+      "id": "whatsapp_extortion_threats",
+      "title": "Responding Safely to WhatsApp Threats, Blackmail & Digital Arrest Calls",
+      "organization": "I4C Citizen Cyber Safety Advisory / cybercrime.gov.in",
+      "url": "https://cybercrime.gov.in",
+      "source_type": "VERIFIED_OFFICIAL_SOURCE",
+      "last_verified": "2026-12-13",
+      "topics": ["threatening", "threat", "whatsapp", "blackmail", "extortion", "digital arrest", "police", "cbi", "video call"],
+      "content": "Official Indian law enforcement agencies (Police, CBI, ED, Customs, TRAI, RBI) do NOT conduct 'Digital Arrests' over WhatsApp or video calls and do NOT demand money into 'escrow' or 'verification' accounts. Victims facing WhatsApp threats, coercion, or impersonation must stop engaging with the caller, never pay hush money, preserve uncropped screenshots and numbers, block/report inside WhatsApp, and file on cybercrime.gov.in + Chakshu.",
+      "action_steps": [
+        "Do NOT reply, negotiate, argue, or send any money to the threatening contact.",
+        "Capture uncropped screenshots showing the full WhatsApp number/profile, message timestamps, and any UPI IDs or links shared.",
+        "Block and report the sender inside WhatsApp, submit the number on https://sancharsaathi.gov.in (Chakshu), and file a complaint at https://cybercrime.gov.in (or dial 1930 if money was paid)."
+      ]
+    },
+    {
+      "id": "fake_job_internship_reporting",
+      "title": "Fake Job & Internship Offer Scam Containment & Reporting",
+      "organization": "I4C / Sanchar Saathi Employment Fraud Advisory",
+      "url": "https://cybercrime.gov.in",
+      "source_type": "VERIFIED_OFFICIAL_SOURCE",
+      "last_verified": "2026-12-13",
+      "topics": ["fake job", "internship", "offer", "registration fee", "training fee", "deposit", "recruiter", "hr"],
+      "content": "Legitimate employers never ask candidates to pay registration fees, laptop/kit deposits, training charges, or refundable verification fees via UPI or personal links. If you received or paid toward a fraudulent job/internship offer, halt all further transfers, verify the role independently on the employer's official career portal, preserve chat/email headers and payment receipts, and report financial losses on 1930 / cybercrime.gov.in plus recruiter numbers on Chakshu.",
+      "action_steps": [
+        "Stop all further registration, kit, laptop, or security-deposit payments immediately.",
+        "Verify any alleged offer directly on the company's official careers page (do not contact phone numbers listed on the suspicious offer).",
+        "Preserve the offer letter PDF, email headers, chat screenshots, UPI IDs, and UTRs; file at https://cybercrime.gov.in (and call 1930 if money was lost) and report the recruiter contact on https://sancharsaathi.gov.in."
+      ]
+    },
+    {
+      "id": "evidence_preservation_guidance",
+      "title": "Preserving Digital Evidence & SHA-256 Integrity Hashes",
+      "organization": "I4C Digital Evidence & CERT-In Citizen Security Guidance",
+      "url": "https://cybercrime.gov.in",
+      "source_type": "VERIFIED_OFFICIAL_SOURCE",
+      "last_verified": "2026-12-13",
+      "topics": ["evidence", "preserve", "screenshot", "documents", "sha256", "hash", "organize", "statement", "logs"],
+      "content": "Strong digital evidence helps investigators and bank fraud teams trace transactions accurately. Keep original uncropped screenshots showing timestamps, URLs, phone numbers, and UPI IDs; download official PDF bank statements and payment receipts containing the UTR/RRN; save original emails (.eml) if applicable; and avoid editing or forwarding compressed copies that strip metadata. Computing SHA-256 hashes (available in Section 4) documents file integrity.",
+      "action_steps": [
+        "Collect uncropped screenshots of chats/SMS/emails showing full phone numbers, handles, links, and timestamps.",
+        "Download official bank/UPI app transaction receipts showing the 12-digit UTR/RRN and beneficiary UPI ID/account.",
+        "Do not crop, annotate over, or re-save screenshots; hash originals in Section 4 (SHA-256 Evidence Log) before uploading to https://cybercrime.gov.in."
+      ]
+    },
+    {
+      "id": "account_compromise_phishing_recovery",
+      "title": "Securing Compromised Accounts, Credentials & Devices After Phishing",
+      "organization": "CERT-In & Official Platform Security Recovery Guidance",
+      "url": "https://www.cert-in.org.in",
+      "source_type": "VERIFIED_OFFICIAL_SOURCE",
+      "last_verified": "2026-12-13",
+      "topics": ["phishing", "compromise", "hacked", "password", "otp", "anydesk", "teamviewer", "device", "2fa", "account"],
+      "content": "If a phishing link captured login details, OTPs, or a remote-access app (AnyDesk, TeamViewer, QuickSupport) was installed, disconnect or uninstall the remote app immediately, change banking/UPI/email passwords from a separate clean trusted device, sign out of unknown active sessions, enable multi-factor authentication (MFA/2FA), and alert your bank/platform via official recovery channels.",
+      "action_steps": [
+        "Uninstall any unknown remote-control or unverified .apk apps immediately (disable Wi-Fi/mobile data temporarily if active screen control is suspected).",
+        "Change email, UPI, and netbanking passwords/MPIN from a separate clean trusted device.",
+        "Sign out all active web/app sessions and enable 2FA/MFA through official platform security settings; notify your bank via its verified helpline if banking credentials or OTPs were exposed."
+      ]
+    }
+  ]
+}

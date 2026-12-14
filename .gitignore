@@ -1,0 +1,52 @@
+# ==============================================================================
+# KavachNet — Root .gitignore
+# Protects environment secrets, local caches, build outputs & large dependencies
+# while preserving source code, RAG datasets, and trained model artifacts.
+# ==============================================================================
+
+# --- Environment & Credential Files ---
+.env
+.env.*
+*.env
+!.env.example
+!backend/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*service-account*.json
+
+# --- Python Cache, Virtual Environments & Tooling ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.installed.cfg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Frontend Node / Vite / TypeScript Outputs ---
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# --- Logs, Temporary & OS / Editor Files ---
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

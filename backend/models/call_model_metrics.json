@@ -1,0 +1,127 @@
+{
+  "model_version": "call-ml-v3",
+  "ml_model_mode": "featureunion-tfidf-calibrated-logreg+intent-escalation",
+  "accuracy": 0.981,
+  "precision": 0.9771,
+  "recall": 0.9846,
+  "f1": 0.9808,
+  "total_samples": 269,
+  "sample_count": 269,
+  "fake_samples": 133,
+  "real_samples": 136,
+  "fake_count": 133,
+  "real_count": 136,
+  "user_trained_samples": 6,
+  "cv_accuracy": 0.981,
+  "eval_split": "stratified_kfold_seed_only",
+  "eval_sample_count": 263,
+  "trained_at_utc": "2026-12-13T11:26:30Z",
+  "top_learned_features": {
+    "fake_tokens": [
+      {
+        "token": "rs",
+        "weight": 1.064
+      },
+      {
+        "token": "pay",
+        "weight": 0.545
+      },
+      {
+        "token": "whatsapp",
+        "weight": 0.516
+      },
+      {
+        "token": "group",
+        "weight": 0.514
+      },
+      {
+        "token": "now",
+        "weight": 0.512
+      },
+      {
+        "token": "right now",
+        "weight": 0.487
+      },
+      {
+        "token": "join",
+        "weight": 0.476
+      },
+      {
+        "token": "and",
+        "weight": 0.464
+      }
+    ],
+    "real_tokens": [
+      {
+        "token": "the",
+        "weight": 0.765
+      },
+      {
+        "token": "at",
+        "weight": 0.76
+      },
+      {
+        "token": "hi",
+        "weight": 0.562
+      },
+      {
+        "token": "calling",
+        "weight": 0.553
+      },
+      {
+        "token": "morning",
+        "weight": 0.493
+      },
+      {
+        "token": "am",
+        "weight": 0.468
+      },
+      {
+        "token": "you",
+        "weight": 0.459
+      },
+      {
+        "token": "calling to",
+        "weight": 0.394
+      }
+    ]
+  },
+  "recent_trained_samples": [
+    {
+      "text": "Hello, I am calling from your bank's verification department. Your account access has been temporarily restricted due to a security issue. To restore access immediately, please share the OTP received on your registered mobile number. Do not delay, otherwise your account may remain blocked.",
+      "label": 1,
+      "trap_type": "digital_arrest_impersonation",
+      "source": "user_feedback"
+    },
+    {
+      "text": "Hello, congratulations! Your resume has been selected for a high-paying software developer internship. You must complete your registration today. A refundable security deposit of 2500 rupees is required to confirm your interview slot. After payment, we will add you to our private WhatsApp interview group. Do not delay because only two seats are remaining. Send the payment screenshot immediately.",
+      "label": 1,
+      "trap_type": "payment_fee_demand",
+      "source": "user_feedback"
+    },
+    {
+      "text": "Yeah. Yes. Vijaya, speaking to whom? Hi, this is Nitisha, and I'm calling from waffle grid technologies. Okay. Actually, I got a profile within a week. And currently, we are hiring for the box engineer in our organization. Okay. So, uh, this is for Bangalore location and the work mode currently working from office. So, I just wanted to know like, are you interested into it? And currently looking for a job or job change? Yeah, so I am looking for a job change. You are looking, right? Yeah. Uh, Vijaya, moving further, I just wanted to know, what's your notice period? Already completed my notice period. 21st October is my last working day. Okay. That's great. So, can you please help me out with the total years of experience? I have 3.3 years of experience as an AWS DevOps engineer. 3.8 years, right? 3.3. It's a 3.3. Yeah. And how much experience you have with the relevant experience you have with DevOps? Actually, total experience 3.8, relevant experience 3.3. Acha. Got it. Total is Okay. Fine. And how much experience you have with uh Grafana, Kubernetes, Jenkins, Terraform? In all, 3. In all, 3. 3 years of experience. Okay. All 3. So, what kind of projects you were working on? Uh, two projects. Uh, first one is uh banking and second one is your car rental. Hey, that's great. You have experience into banking domain also. Yeah. Oh, nice. So, what kind of roles and responsibilities you were handling over there? Sorry? What kind of roles and responsibilities you have you were handling in that particular project? Yeah. Uh, creating and hmm maintaining Jenkins CICD pipeline, and infrastructure closing using Terraform, configuration management using Ansible, docker image uh creation and a container management, Kubernetes deployment and the trouble shooting, monitoring applications using Prometheus and Grafana, managing source code uh through GitHub, that's it. Got it. So, like Vijaya, uh I wanted to know if everything goes well, then when can you join us? What's your You have immediate joiner. Your current location is Bangalore, right? Yeah. Okay. You're an immediate joiner. Yeah, so what's your current CTC 6.5 LPA. Is that all fixed? Yeah. And what are you expecting? 9 or 10 LPA. Uh, okay. So, can we go with somewhere around 9 LPA? All fixed. Okay. Yeah. So, In 9 or 10 LPA Yeah, actually, we do not have maximum we can go somewhere around 9 LPA, and that only I proposed to you. So, like we can go with the 9 LPA. Okay, I'm with that. Sorry? Okay, I'm with that. Uh, I'm not getting your point. I am okay with 9 LPA. Yeah, you're okay now, right? So, like what was the reason why you left the organization? May know of that? Yeah. Um, curren- uh currently, my project is completed. Acha. Project was over. Yeah. So, that's why um looking for a job change. Okay. Fine. Got it. So, Vijaya, there will be three rounds. First round will be assessment round, which will be 30 to 40 minutes round, where multiple-choice questions and two coding questions will be there. Okay. Second round will be a 10 minutes interaction round with my account manager. She will be just uh checking your mindset, and why you are looking for a job, she will be checking what kind of projects you have done, as you are into banking domain, that is a plus for us, because the client we are working on synergies, uh they are involved into banking, Okay. some tools, and involved into banking projects. So, they also prefer someone who holds good experience with banking domain also. So, how much experience you have with banking? I have 2 years of experience. 2 years, that's really good. So, like uh that is also very plus. So, like uh she will be asking that only, and af- if everything goes well, she will be sharing your profile today onwards uh with the client and we'll go with the final round with the client. Okay? Yeah. So, like today, at what time I can align the assessment for? Like, is any chances, can I align it for 11:30 or 12:00? Yeah. Okay. So, 11:30 is fine? Yeah. Okay, so I am blocking the calendar and sharing you the invite right away. It's a online assessment. Please Vijaya, remember one thing, once you have answered the question, and click on the next option, Okay. you cannot go back to the previous question again. So, first answer that particular question, then only click on next option. Okay? And once you complete that assessment, do let me know that you have completed, so that I can if you are short-listed, to short-list that assessment, you need every 60%. So, if once you have short-list that assessment, I will be directly aligning your call with the uh like account manager. Yeah. Okay. Sure. Okay, so I'm sharing the company details and JD over your mail ID and I'm sharing the details also. Over your mail ID only the assessment details. Just go through it and start your assessment by 11:30, okay. And if you have any doubt, you can save my number by the name Nitisha, and connect to me directly. Okay, sure. Okay? Yeah, okay. Yeah. Okay. Thank you. Bye.",
+      "label": 0,
+      "trap_type": "genuine_interview_call",
+      "source": "user_feedback"
+    },
+    {
+      "text": "You can go through that. Okay, ma'am. On 5th of, uh, you are okay to go for face to face, right? Yes. In Coimbatore. What is? Yes. In Coimbatore, you're, okay. I'll just share you now. You can go through that in 10-15 minutes. Okay? So, uh, before 4:00, I'll share you. Okay? No problem, right? Okay. Bye-bye.",
+      "label": 0,
+      "trap_type": "genuine_interview_call",
+      "source": "user_feedback"
+    },
+    {
+      "text": "Afternoon, this is Sharma from Prime Supply Global Technologies. Actually, just call you regarding for the job opening, so currently are you looking any job or job change? Yeah, I'm looking for a job change. Fine, are you currently working? Uh no, I completed my notice period. Completed your notice period. Okay, do you have any offers or any pipelines in your hand? No, I don't have. May I know your last working day and last CTC part? Last work working day is 21st October is my last working day. Current CTC 6.5 LPA. 6.5. So Vijaya like uh how many years experience into like uh Grafana dashboards? Yeah, I have 3 years 3.3 years for experience. 3.3, okay. Do you have that experience of dash dashboard creation, panels, variables, transformations, annotations, drill-downs, dashboard links, provisioning? Yeah, all are 3 All are 3+ years, okay. So uh you are in to which organization last? Sorry? What's your last worked organization? Hypno Technologies. Hypno Exner, E-X Okay, Exner Technologies, that is in permanent or contract to hire? Permanent ah, okay. You have the PF account and everything, right? Yeah, I have. All. Okay. Fine, ah your last CTC will be 6.5, right? Yeah. Yes. And our expected would be 10, right? 9 to 11 LPA. 9 to 11, okay. So, uh you are in to Bangalore or any other location? Hmm, any other location, Bangalore. Okay, so are you holding any offers or any final No, I don't have. Okay, you are available to take the interviews right from tomorrow onwards? Yeah, okay, fine Vijaya, I'm just sharing the JD and everything, your highest qualification is BSc, right? Yeah. Yes, completed. That is in regular? Sorry? Yeah, regular, na? Okay, fine, this is your email ID, right? Vijayadevopps93@gmail.com. Yeah. That Yeah. Okay, fine, I'm just drop the JD and everything, please to check once and revert me on that, okay. Yeah, thank you, Vijaya. Have a nice day. Thank you.",
+      "label": 0,
+      "trap_type": "genuine_interview_call",
+      "source": "user_feedback"
+    },
+    {
+      "text": "Hello ఆ ఇది సత్య ఆ ఎవరు? Hello ఆ తెలుగు ఆ? యా ఆ సో హాయ్ నేను రుషిక స్టూడెంట్ కమ్యూనిటీ Microsoft స్టూడెంట్ క్లబ్ నుంచి కాల్ చేస్తున్నా ఓకే. ఆ సో యాక్చువల్ గా మేమొక స్టూడెంట్ కమ్యూనిటీ క్రియేట్ చేస్తున్నాము ఓకే. సో అందులో ఒక వేరియస్ అపర్చునిటీస్ ఆ ఫ్రొం మైక్రోసాఫ్ట్, ఎ డబ్ల్యూ ఎస్, ఐ బి ఎం అండ్ ఇంకా వేరే కంపెనీస్ ఆ ఓకే. సో ఆ గ్రూప్ లో మేము ఆ డైలీ డైలీ అప్డేట్స్ ఉంటాది ఎందుకు అని అంటే ఇంటర్న్షిప్స్ ఏమన్నా ఉన్నాయా? ఏదంటే ఏమన్నా వర్క్ షాప్స్, హాకథాన్స్ ఆ ఓకే. రీప్లేస్మెంట్స్ ఇంకేమన్నా ఇంకేమన్నా అదర్ అపర్చునిటీస్ ఉంటే మేము అందులో షేర్ చేస్తాము. ఓకే. అండ్ ఆ సో ఆ ఇది నీ వాట్సాప్ నెంబరే నా? యా. ఆ నేను అందులో టెక్స్ట్ చేస్తా ఒకసారి నాకు రిప్లై ఇవ్వు. ఓకే. ఒక వన్ మినిట్ ఉండు. యా నేను టెక్స్ట్ చేసినా ఒకసారి చూడు. ఆ నేనొక గ్రూప్ పెట్టినా అందులో జాయిన్ అవ్వు. ఓకే. అందులో జాయిన్ అయినావా? యా. ఆ జాయిన్ అయినాక అందులో డైరెక్ట్ యాడ్ ఆప్షన్ ఉంటాది అందులో నువ్వు నీ ఫ్రెండ్స్ ని ఇంకా క్లాస్ మేట్స్ ని జాయిన్ చేపించు సరేనా? ఓకే. ఆ ఇప్పుడు నీకు ఆప్షన్ ఉంది నువ్వు జాయిన్ చేపిస్తావా ఒక నీ ఫ్రెండ్స్ ని? ఓకే. ఇది ఏమైనా పెయిడ్ అదే ఐ మీన్ పెయిడ్ ఇంటర్న్షిప్ ఏమన్నా అవ్వడనికి అలా ఏం ఉండది అంటే మాకు అక్కడ కంపెనీస్ ఏమేమి ప్రొవైడ్ చేస్తాయో మేము మీకు అవి ఇక్కడ ప్రొవైడ్ చేసేస్తాం. ఓకే. జస్ట్ మైక్రోసాఫ్ట్ రిలేటెడ్ ఉంటాయి. ఓకే. ఇంకా వేరే వేరే కంపెనీస్ కూడ ఉంటాయి. ఓకే. ఆ నీ ఫ్రెండ్స్ ని ఇప్పుడు యాడ్ చెయ్ ఒక ఫైవ్ టు సిక్స్ మెంబెర్స్ ఓకేనా? ఓకే. ఆ చేస్తావా పక్కా? యా. ఓకే థాంక్యూ.",
+      "label": 1,
+      "trap_type": "group_internship_trap",
+      "source": "user_feedback"
+    }
+  ]
+}
